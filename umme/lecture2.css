@@ -1,0 +1,90 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(-45deg, #1f1c2c, #3a3a52, #2b5876, #4e4376);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding:40px 0;
+  margin:0;
+}
+
+@keyframes gradientBG{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.container{
+  width:700px;
+  background:#94eaf0;
+  border:2px solid #0c5179;
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 70px 50px rgba(0,0,0,0.2);
+}
+
+/* Lecture title box */
+.lecture-title{
+  background:#0c5179;
+  color:white;
+  text-align:center;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:25px;
+}
+
+.lecture-title h1{
+  margin:0;
+  font-size:40px;
+}
+
+/* Headings */
+h2{
+  color:#0c5179;
+}
+
+h3{
+  color:#0c5179;
+}
+
+/* Paragraph */
+p{
+  line-height:1.6;
+  font-size:16px;
+}
+
+/* Lists */
+ul{
+  padding-left:20px;
+}
+
+li{
+  margin:8px 0;
+}
+
+/* Buttons area */
+.buttons{
+  margin-top:25px;
+  display:flex;
+  justify-content:space-between;
+}
+
+/* Buttons */
+a{
+  text-decoration:none;
+  border:2px solid #0c5179;
+  padding:8px 18px;
+  border-radius:8px;
+  color:#0c5179;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+a:hover{
+  background:#0c5179;
+  color:white;
+}

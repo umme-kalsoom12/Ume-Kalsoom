@@ -1,0 +1,111 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(-45deg, #1f1c2c, #3a3a52, #2b5876, #4e4376);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+  margin: 0;
+}
+
+/* Animation for moving background */
+@keyframes gradientBG {
+  0%{
+    background-position: 0% 50%;
+  }
+  50%{
+    background-position: 100% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
+}
+
+.container{
+  width:700px;
+  background:#94eaf0; /* light green contrast */
+  padding:25px;
+  border:2px solid #0c5179;
+  padding:10px 25px;
+  border-radius:25px;
+  box-shadow:0 70px 50px rgba(0, 0, 0, 0.2);
+}
+
+.header{
+  margin-bottom:15px;
+}
+
+.header h1{
+  font-size:48px;
+  text-align:center;
+  margin:0 0 15px 0;
+  color:#0c5179; /* dark green for contrast */
+}
+
+/* Name & Reg No Box */
+.info-box{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#94eaf0; /* slightly lighter green */
+  border:2px solid #0c5179;
+  padding:10px 20px;
+  border-radius:10px;
+  margin-bottom:25px;
+  font-weight:bold;
+  font-size:18px;
+  color:#0c5179;
+}
+
+/* Table Styling */
+table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0 12px;
+}
+
+th{
+  display:none;
+}
+
+tr{
+  background:#0c5179; /* dark green row */
+  color:#ffffff; /* light green text */
+  border-radius:10px;
+}
+
+td{
+  padding:12px;
+}
+
+td:first-child{
+  width:140px;
+  font-weight:bold;
+}
+
+td:nth-child(2){
+  width:380px;
+}
+
+td:last-child{
+  text-align:right;
+}
+
+a{
+  text-decoration:none;
+  border:2px solid #ffffff;
+  padding:6px 18px;
+  border-radius:8px;
+  color:#ffffff;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+a:hover{
+  background:#94eaf0;
+  color:#0c5179;
+}
